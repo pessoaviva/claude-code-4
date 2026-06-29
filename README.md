@@ -8,14 +8,18 @@ Página única, responsiva, construída com HTML + Tailwind CSS (via CDN).
 - `index.html` — a landing page completa (single page).
 - `vercel.json` — configuração de deploy estático na Vercel (URLs limpas + headers de segurança).
 
-## Antes de publicar
+## Integração com a Kirvano (upsell)
 
-Substitua os dois placeholders em `index.html` (use Ctrl+F):
+A cobrança/recusa é feita pelo **script de upsell da Kirvano**, não por links:
 
-| Placeholder | O que é |
-| --- | --- |
-| `{{LINK_UPSELL_KIRVANO}}` | Link de **aceite** da Kirvano (botão "SIM") |
-| `{{LINK_RECUSA}}` | Link de **recusa** (ir só para a leitura) |
+- No fim do `<body>`, um `<script>` inline define `offer`, `nextPageURL` e
+  `refusePageURL`, e em seguida o `upsell.min.js` da Kirvano é carregado (nessa
+  ordem, para as variáveis já existirem no `window`).
+- O botão **"SIM"** tem a classe `kirvano-payment-trigger` (dispara a cobrança).
+- O link de **recusa** tem a classe `kirvano-refuse-trigger`.
+
+Para trocar a oferta, altere o valor de `offer` no script inline (o `offer` atual
+é `0a5a0f2c-4f07-49c9-965c-15f5efb4f726`).
 
 ## Oferta
 
