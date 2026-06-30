@@ -1,0 +1,93 @@
+{
+  "generated_at": "2026-06-30",
+  "account_id": "act_741811555147578",
+  "currency": "BRL",
+  "assumptions": {
+    "ticket_medio": 45,
+    "break_even_cpa": 30,
+    "roas_meta": 1.5,
+    "benchmark_ctr_nicho": { "min": 1.5, "max": 2.5, "label": "Tarô / espiritualidade (~1,5–2,5%)" },
+    "benchmark_cpm_brasil": { "min": 20, "max": 35, "label": "Brasil (~R$20–35)" }
+  },
+  "account_totals": {
+    "spend": 9.38,
+    "impressions": 419,
+    "reach": 314,
+    "clicks": 18,
+    "ctr": 4.30,
+    "cpc": 0.52,
+    "cpm": 22.39,
+    "frequency": 1.33,
+    "purchases": 0,
+    "revenue": 0,
+    "roas": 0,
+    "cpa": null
+  },
+  "campaigns": [
+    {
+      "id": "120232205016730134",
+      "name": "[creatina] cretina darklab",
+      "status": "ACTIVE",
+      "objective": "OUTCOME_SALES",
+      "spend": 9.38,
+      "impressions": 419,
+      "clicks": 18,
+      "purchases": 0,
+      "cpa": null,
+      "cpa_label": "∞ (sem conversões rastreadas)",
+      "ctr": 4.30,
+      "ctr_vs_benchmark": "acima",
+      "ctr_assessment": "CTR de 4,30% está ~72% acima do topo do benchmark do nicho (1,5–2,5%). Criativo e segmentação estão atraindo cliques de forma excelente.",
+      "cpm": 22.39,
+      "cpm_vs_benchmark": "dentro",
+      "cpm_assessment": "CPM de R$22,39 está no terço inferior do benchmark Brasil (R$20–35). Custo de entrega saudável.",
+      "cpc": 0.52,
+      "roas": 0,
+      "roas_assessment": "ROAS = 0 — nenhuma receita rastreada porque o Pixel nunca registrou evento de Compra. Impossível calcular ROAS real até corrigir o rastreamento.",
+      "recommendation": "CORRIGIR",
+      "recommendation_emoji": "⚠️",
+      "rationale": "Pixel sem evento de Compra disparado — PROBLEMA CRÍTICO. Pausar a otimização por Vendas (OUTCOME_SALES) até o Pixel rastrear corretamente; sem sinal de conversão o algoritmo não consegue otimizar nem é possível medir ROAS/CPA. O CTR de 4,30% é excelente (acima do benchmark) e o CPM está saudável, então o criativo merece ser reaproveitado depois da correção. Verificar instalação do Pixel + CAPI no checkout da Kirvano (validar com o Facebook Pixel Helper).",
+      "action_items": [
+        "Instalar/validar o Pixel + Conversions API (CAPI) no checkout da Kirvano",
+        "Disparar uma compra-teste e confirmar o evento 'Purchase' no Events Manager",
+        "Só então retomar/escalar a campanha de Vendas reaproveitando o criativo de CTR 4,30%"
+      ]
+    },
+    {
+      "id": "120231719337760134",
+      "name": "Nova campanha de Reconhecimento",
+      "status": "PAUSED",
+      "objective": "OUTCOME_SALES",
+      "spend": 0.0,
+      "impressions": 0,
+      "clicks": 0,
+      "purchases": 0,
+      "cpa": null,
+      "cpa_label": "— (nunca rodou)",
+      "ctr": null,
+      "ctr_vs_benchmark": "sem_dados",
+      "ctr_assessment": "Sem dados — a campanha nunca entregou impressões.",
+      "cpm": null,
+      "cpm_vs_benchmark": "sem_dados",
+      "cpm_assessment": "Sem dados.",
+      "cpc": null,
+      "roas": 0,
+      "roas_assessment": "Sem dados — R$0 gasto.",
+      "recommendation": "CORRIGIR",
+      "recommendation_emoji": "⚠️",
+      "rationale": "R$0 gasto, nunca rodou (criada em 28/set/2025, status PAUSED). Nome diz 'Reconhecimento' mas o objetivo está como OUTCOME_SALES — há incoerência entre intenção e configuração. Verificar se objetivo, público e criativo estão corretamente configurados. Considerar mesclar com a estratégia de aquisição fria planejada (público amplo por interesse: tarô, astrologia, espiritualidade; mulheres 25–55, Brasil).",
+      "action_items": [
+        "Revisar objetivo vs. intenção (Reconhecimento x Vendas)",
+        "Conferir público, orçamento e criativo antes de ativar",
+        "Avaliar mesclar com a campanha de Aquisição Fria planejada"
+      ]
+    }
+  ],
+  "next_steps_gerais": [
+    "Configurar o funil completo na Kirvano (order bump R$17 + upsell R$47–67 + downsell R$19).",
+    "Validar o Pixel com o Facebook Pixel Helper antes de subir qualquer campanha de Vendas.",
+    "Começar com R$30–50/dia e avaliar em 7 dias.",
+    "Meta: ROAS ≥ 1,5 com ticket médio de R$45 (break-even ~R$30 de CPA).",
+    "Política da Meta: não usar atributos pessoais nos criativos (ex.: 'você está sofrendo por um término?')."
+  ]
+}

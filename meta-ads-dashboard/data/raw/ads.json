@@ -1,0 +1,40 @@
+{
+  "fetched_at": "2026-06-30",
+  "account_id": "act_741811555147578",
+  "currency": "BRL",
+  "source": "Meta Graph API v21.0 (via Meta Ads MCP) — date_preset=maximum",
+  "ads": [
+    {
+      "id": "120232205016720134",
+      "name": "Creatina darklab",
+      "status": "PAUSED",
+      "adset_id": "120232205016710134",
+      "campaign_id": "120232205016730134",
+      "spend": 0.0,
+      "impressions": 0,
+      "reach": 0,
+      "clicks": 0,
+      "ctr": null,
+      "cpc": null,
+      "cpm": null,
+      "frequency": null
+    },
+    {
+      "id": "120234814100250134",
+      "name": "Creatina darklab — Cópia",
+      "status": "ACTIVE",
+      "adset_id": "120232205016710134",
+      "campaign_id": "120232205016730134",
+      "spend": 9.38,
+      "impressions": 419,
+      "reach": 314,
+      "clicks": 18,
+      "ctr": 4.30,
+      "cpc": 0.52,
+      "cpm": 22.39,
+      "frequency": 1.33,
+      "date_start": "2025-09-28",
+      "date_stop": "2025-09-29"
+    }
+  ]
+}
